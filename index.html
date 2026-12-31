@@ -200,9 +200,10 @@
   <header class="hero">
     <p class="tag">looking for a curricular internship · from Feb 2027</p>
     <h1>Nuno Cerqueira</h1>
-    <p class="lede">Final-year <b>Computer Engineering</b> student at ISEP, building systems from
-      the hardware layer up — RISC-V routines, embedded sensors, PL/SQL data models, and the
-      Java code that ties them together. Drawn to software where correctness is non-negotiable.</p>
+    <p class="lede">Final-year <b>Computer Engineering</b> student at ISEP who likes building complete
+      systems — Java and Angular applications with serious test suites, networks, low-level code,
+      and personal projects with 3D, multiplayer and local AI models. Looking for a team where I can
+      keep learning and stay on after the internship.</p>
     <div class="linkrow">
       <a href="mailto:cerqueiranono1235@gmail.com">EMAIL</a>
       <a href="https://github.com/1240821" target="_blank" rel="noopener">GITHUB</a>
@@ -280,6 +281,47 @@
         <span>Java 21</span><span>Spring Boot</span><span>Angular</span><span>Prolog</span><span>Keycloak</span><span>PostgreSQL</span><span>Playwright</span>
       </div>
     </div>
+
+    <div class="project" data-index="06">
+      <h3>Pizzatório — multiplayer factory game</h3>
+      <div class="meta">Personal project · Dec 2026</div>
+      <p>A browser automation game in the spirit of Satisfactory, with a food theme: the player is
+        dropped on a 1.5 km island to extract ingredients, build a factory and deliver orders, alone or
+        with friends. Multiplayer runs through rooms on a Node.js server with no dependencies, and the
+        factory simulation is shared code that runs identically in the browser and in Node, with its
+        own tests. The island and the machine models are made in Blender and exported with Draco and
+        WebP compression.</p>
+      <div class="stack">
+        <span>three.js</span><span>Node.js</span><span>Blender</span><span>JavaScript</span>
+      </div>
+    </div>
+
+    <div class="project" data-index="07">
+      <h3>Local-LLM security lab</h3>
+      <div class="meta">Personal project · Dec 2026 · built with an AI coding assistant</div>
+      <p>A study of how well locally run models can act as autonomous testers against OWASP Juice Shop,
+        an intentionally vulnerable web app running on my own machine. I compared inference engines
+        (Ollama, Atomic Engine, Basalt) and models: models up to 20B parameters solved 0 of 24 targets,
+        while a 35B mixture-of-experts model solved 20 of 24 in 85 seconds. I wrote a standalone
+        tool-calling agent with scope limits and full logging, and debugged the open-source ARTEX platform
+        until it solved 15 of 118 challenges.</p>
+      <div class="stack">
+        <span>Python</span><span>Docker</span><span>PostgreSQL</span><span>Local LLMs</span>
+      </div>
+    </div>
+
+    <div class="project" data-index="08">
+      <h3>Autonomous Minecraft bots</h3>
+      <div class="meta">Personal project · Dec 2026 · built with an AI coding assistant</div>
+      <p>Three AI bots that play Minecraft on their own overnight, driven by a local Qwen2.5-7B model
+        served with llama.cpp, using the open-source Mindcraft framework on a Paper server. I wrote the
+        PowerShell watchdog that restarts any crashed process and a private bot-to-bot messaging channel
+        over a local TCP socket. Along the way I found that a 4-bit KV cache made the model's answers
+        incoherent and moved to 8-bit.</p>
+      <div class="stack">
+        <span>llama.cpp</span><span>Node.js</span><span>PowerShell</span><span>Java (Paper)</span>
+      </div>
+    </div>
   </section>
 
   <section id="skills">
@@ -295,7 +337,7 @@
           <li>C / C++</li>
           <li>Python</li>
           <li>RISC-V Assembly</li>
-          <li>Angular / TypeScript</li>
+          <li>Angular / TypeScript / JavaScript</li>
           <li>Prolog</li>
           <li>SQL / Oracle PL-SQL</li>
         </ul>
@@ -307,6 +349,8 @@
           <li>TCP/IP, OSPF, VoIP, DHCP, ACLs</li>
           <li>Cisco Packet Tracer</li>
           <li>Linux (Ubuntu, CachyOS)</li>
+          <li>Docker, PostgreSQL</li>
+          <li>Local LLMs (llama.cpp, Ollama)</li>
         </ul>
       </div>
       <div class="skillgroup">
@@ -314,7 +358,8 @@
         <ul>
           <li>Git / GitHub</li>
           <li>Agile / Scrum</li>
-          <li>Unit testing (JUnit)</li>
+          <li>Testing (JUnit, Playwright)</li>
+          <li>three.js, Node.js, Blender</li>
           <li>Object-oriented design</li>
         </ul>
       </div>
